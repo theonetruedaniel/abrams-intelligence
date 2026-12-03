@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated November 28, 2026. This is a deduplicated map of **212 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **315 entries** (150 frozen catalog records plus 165 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 3, 2026. This is a deduplicated map of **213 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **316 entries** (150 frozen catalog records plus 166 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 185 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 186 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -2188,6 +2188,29 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 
 ## Models and inference
+
+<a id="magnitudedev-magnitude"></a>
+### Magnitude
+
+[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) · **Shortlisted / planned**
+
+- **Purpose**. Local inference engine with tiered GPU, RAM and SSD placement for supported models and an OpenAI-compatible API.
+- **Architecture fit**. Q-162 / E/H/I/J, BO-04 and BO-05. Compare native Windows Magnitude with Ollama and direct llama.cpp for local assistant chat and document work. OpenSet and Edge0 provide adjacent CPU and streaming comparisons. Evaluate the exact upstream route, reusable licensed components, an independent Core adapter and deferral. Developer use is a local model test endpoint.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 root. Exact engine, model, driver and package rights remain separate. Upstream performance claims do not measure the Abrams host.
+- **Next gate**. Pin Windows x64 artifact, backend and model/quantization. Compare matched workloads against baseline engines. Measure responsiveness, peak memory, disk I/O and model quality. Verify endpoint binding, egress, update behavior, request cancellation, worker shutdown and stored artifacts. Keep route authorization with Core.
+- **Evidence**. Pinned README, license, Windows and WSL documentation, CLI and container sources, backend design and executor storage-worker source.
+- **Record IDs:** inference.magnitude
+- **Recorded revision:** 910072b14f6a524e1e3a5acb7827af63a0fa1d62
+- **Review date:** 2026-12-03
+
+- The README describes tiered placement of sparse MoE experts and prefetch from SSD through RAM to VRAM. The executor source includes owner-scoped storage workers and the backend design separates submission from terminal completion. Actual throughput, I/O contention and teardown need measurement.
+- Windows installation documentation specifies x64, CPU and compatible CUDA or Vulkan hardware. The backend design distinguishes CPU, Metal and CUDA execution. Verify the exact Windows binary, driver, selected backend and supported model family before generalizing from other platforms.
+- The Windows CLI documentation describes updates during serving and a separate directory for models and settings. Treat installation, update, model provisioning and agent setup as separate effects. Verify version stability, paths and rollback.
+- Direct API use is the initial integration variant. Agent configuration, desktop UI and container serving each have separate binding, access, credential, storage and shutdown questions.
+- Match model, quantization, context and sampling for engine comparisons wherever possible. If weights differ, compare complete routes and score quality separately. Include cold and warm load, first token, decode, concurrent requests, VRAM/RAM peaks, SSD reads and writes, responsiveness and cancellation.
+
+[Source 1](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/README.md) · [Source 2](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/LICENSE) · [Source 3](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/docs/installation/windows.mdx) · [Source 4](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/docs/api/windows-wsl.mdx) · [Source 5](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/inference/docs/seismic/execution/backends.md) · [Source 6](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/inference/engine/executor/src/storage_thread.rs) · [Source 7](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/cli/src/server/serve-owner.ts) · [Source 8](https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/packaging/docker/Dockerfile)
+
 
 <a id="opensetlabs-openset-llm"></a>
 ### OpenSet LLM
