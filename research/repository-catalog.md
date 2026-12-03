@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 3, 2026. This is a deduplicated map of **213 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **316 entries** (150 frozen catalog records plus 166 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 3, 2026. This is a deduplicated map of **214 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **317 entries** (150 frozen catalog records plus 167 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 186 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 187 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -2188,6 +2188,29 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 
 ## Models and inference
+
+<a id="openvinotoolkit-openvino"></a>
+### OpenVINO
+
+[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · **Shortlisted / planned**
+
+- **Purpose**. Toolkit for converting, compiling and running local models on CPU and supported Intel graphics and NPU hardware.
+- **Architecture fit**. Q-163 / E/H/I/J, BO-04 and BO-05. Compare native Windows CPU with the existing ONNX Runtime path where available, then qualify Intel GPU or NPU only on eligible hardware. Use a matched ONNX embedding or vision model for the first comparison. Test a separately pinned GenAI pipeline for chat against Ollama and llama.cpp when feasible. Developer use is a reproducible conversion and device benchmark.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 root. Confirm exact package, driver, dependency and model terms. GenAI, Tokenizers and Model Server are separate companions.
+- **Next gate**. Pin OpenVINO wheel or build, model export and precision, device, driver and Windows version. Compare output parity, cold compilation, warm latency, throughput and memory. Log the actual execution device and test fallback separately. Verify inference cancellation, worker shutdown, cache cleanup, telemetry configuration and egress with synthetic inputs.
+- **Evidence**. Pinned repository docs, platform and device requirements, Python package metadata and C++ compile and request APIs.
+- **Record IDs:** inference.openvino
+- **Recorded revision:** 742006cffb30fd54f846521b18ed2f0cc709a625
+- **Review date:** 2026-12-03
+
+- Core supports explicit device selection when compiling a model. Compare equivalent artifacts first and verify model conversion and numerical parity before attributing differences to hardware.
+- Upstream documents Windows and device-specific driver requirements. A supported OS alone does not qualify a particular Intel GPU or NPU. Start with CPU and record discrete eligibility for each accelerator.
+- OpenVINO AUTO can begin on CPU while a preferred device compiles and can fall back at runtime. Measure the actual device and separate explicit-device and AUTO cases. Abrams Core still decides which model, provider and route to authorize.
+- The Core API exposes asynchronous inference and cancellation. A cancel call alone does not establish full teardown. Measure outstanding request, worker and device cleanup and cache retention.
+- Core, GenAI, Tokenizers and Model Server have separate release and support boundaries. Adopt only a qualified combination and compare local setup, conversion, driver, disk, power and maintenance costs.
+
+[Source 1](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/README.md) · [Source 2](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/LICENSE) · [Source 3](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/pyproject.toml) · [Source 4](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/src/inference/src/cpp/core.cpp) · [Source 5](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/src/inference/src/cpp/infer_request.cpp) · [Source 6](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/about-openvino/release-notes-openvino/system-requirements.rst) · [Source 7](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.rst) · [Source 8](https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.rst)
+
 
 <a id="magnitudedev-magnitude"></a>
 ### Magnitude
