@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 3, 2026. This is a deduplicated map of **214 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **317 entries** (150 frozen catalog records plus 167 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 5, 2026. This is a deduplicated map of **215 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **318 entries** (150 frozen catalog records plus 168 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 187 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 188 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -49,6 +49,29 @@ Free Claude Code, LiteRT-LM, Open Generative AI, DeepSeek Harness, MCPToon, Hono
 | Tools and browsing | Capability-scoped adapters; no inherited tool or account authority. |
 
 ## Agent runtimes
+
+<a id="agentverse-os-agentverse-os"></a>
+### AgentVerse OS
+
+[agentverse-os/AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS) · **Shortlisted / planned**
+
+- **Purpose**. Single-user Ubuntu workspace platform with a browser desktop, per-project Incus containers and views for coding-agent sessions.
+- **Architecture fit**. Q-164 / H/I/J. Evaluate a remote research and coding workspace alongside Substrate and Agent Desktop. Compare project isolation, reconnect and approvals, resource limits and Stop against an Abrams-owned worker baseline. Evaluate a narrow UI or lifecycle reuse option before considering the full host stack. Abrams Core retains permission, model-route and effect ownership.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 root. Upstream reports alpha single-user operation on one test server. Windows is a browser client candidate. Linux hosting, platform support and recovery require independent qualification.
+- **Next gate**. Pin bootstrap and all host, image and agent dependencies. Use an approved disposable Ubuntu host and synthetic projects. Verify cross-project data boundaries, least privilege, egress, reconnect and pending work, all-worker Stop, backup and restore, uninstall and storage cleanup. Compare CPU, RAM, disk, cost and maintenance against a smaller workspace adapter.
+- **Evidence**. Pinned README, license, host bootstrap, Rust package metadata and project gate sources.
+- **Record IDs:** infra.agentverse-os
+- **Recorded revision:** 9cf7afae6797ba0024f9730846f993fae5367f8b
+- **Review date:** 2026-12-05
+
+- Upstream documents an Ubuntu 22.04+ host, at least 8 GB RAM and a preference for separate ZFS storage. Host bootstrap source installs Docker and Incus and changes service configuration. Assess on a dedicated disposable host before considering regular use.
+- The desktop and agent views may inform Abrams project supervision and remote handoff. Incus workspaces with nested Docker and project gates need independent boundary and resource tests. Tailscale perimeter access does not establish per-user authorization.
+- Upstream describes an alpha tested on one server, with no second-user authorization, partial backups and no whole-system restore. Test single-user recovery, destructive host changes, version rollback and complete retirement separately.
+- The source includes a model gate and account credential integration. Initial scope uses synthetic sessions and no real provider credentials, subscription switching or app-store deployment. A device access perimeter is separate from model permissions and outbound traffic.
+- Apache 2.0 covers this repository. Third-party images, agents, hosted networking and provider use have separate terms. Establish exact resource, storage, maintenance and exit costs before reuse.
+
+[Source 1](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/README.md) · [Source 2](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/LICENSE) · [Source 3](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/bootstrap/install.sh) · [Source 4](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/bootstrap/host/install-host.sh) · [Source 5](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/Cargo.toml) · [Source 6](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/src/gate.rs) · [Source 7](https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/src/gateauth.rs)
+
 
 <a id="vstorm-co-agenticos"></a>
 ### AgenticOS

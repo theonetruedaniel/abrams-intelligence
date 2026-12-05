@@ -6,9 +6,9 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 3, 2026. This is the full discovery/intake inventory behind the public overview, not a list of installed dependencies or completed benchmarks. It accounts for **150 September 4 catalog records plus 167 subsequent proposed records: 317 registered entries**. Entries include individual model/API routes, platform prerequisites, local controls and proposed roles; this is not a count of distinct upstream repositories. The separate Laya development experiment and Jev reference projects are identified below without inflating that count.
+Updated December 5, 2026. This is the full discovery/intake inventory behind the public overview, not a list of installed dependencies or completed benchmarks. It accounts for **150 September 4 catalog records plus 168 subsequent proposed records: 318 registered entries**. Entries include individual model/API routes, platform prerequisites, local controls and proposed roles; this is not a count of distinct upstream repositories. The separate Laya development experiment and Jev reference projects are identified below without inflating that count.
 
-Browse the [deduplicated 214-repository catalog](repository-catalog.md) for purposes, architecture fit, verified current links and exact status distinctions. The [progress ledger](../docs/progress.md) follows the existing plan order. Six additional Jev research references remain unregistered; the existing Foreman reference is now a named Q-56 evaluation.
+Browse the [deduplicated 215-repository catalog](repository-catalog.md) for purposes, architecture fit, verified current links and exact status distinctions. The [progress ledger](../docs/progress.md) follows the existing plan order. Six additional Jev research references remain unregistered; the existing Foreman reference is now a named Q-56 evaluation.
 
 The October 16 ten-repository carousel adds nine comparisons (Q-46–Q-54); LangGraph was already registered. Letta's post URL is retained as a collected reference to active letta-ai/letta-code under one record. OpenHands' redirect, AutoGen maintenance status and Kortix/Suna's current license are recorded without treating the post's claims as benchmark results.
 
@@ -28,6 +28,7 @@ The table preserves dated proposed records and the explicitly labeled unregister
 
 | Record / upstream | Intended contribution and comparison | Evidence date / disposition |
 | --- | --- | --- |
+| infra.agentverse-os [source](https://github.com/agentverse-os/AgentVerse-OS/tree/9cf7afae6797ba0024f9730846f993fae5367f8b) | Q-164 / H/I/J. Remote development workspace and project supervision | Source reviewed, planned and untested |
 | inference.openvino [source](https://github.com/openvinotoolkit/openvino/tree/742006cffb30fd54f846521b18ed2f0cc709a625) | Q-163 / BO-04 and BO-05. Native Windows CPU and qualified Intel acceleration | Source reviewed, planned and untested |
 | inference.magnitude [source](https://github.com/magnitudedev/magnitude/tree/910072b14f6a524e1e3a5acb7827af63a0fa1d62) | Q-162 / BO-04 and BO-05. Tiered local inference on Windows | Source reviewed, planned and untested |
 | inference.openset-llm [source](https://github.com/opensetlabs/openset-llm/tree/ba9197ccdcb43fcf8119346820e5e172320e8764) | Q-161 / BO-04 and BO-05. CPU inference and model quality | Source reviewed, planned and untested |
