@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 5, 2026. This is a deduplicated map of **215 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **318 entries** (150 frozen catalog records plus 168 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 5, 2026. This is a deduplicated map of **216 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **319 entries** (150 frozen catalog records plus 169 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 188 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 189 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -3757,6 +3757,29 @@ Sources: [source 1](https://github.com/google/elephant-goldfish-model/blob/bdcfe
 - **Historical intake revision:** `2d9b8f26c8b711481c19b63f1f62779432ef3768`.
 
 ## Tools and browsing
+
+<a id="openai-mcpfs"></a>
+### MCPFS
+
+[openai/mcpfs](https://github.com/openai/mcpfs) · **Shortlisted / planned**
+
+- **Purpose**. Filesystem adapter for discovering MCP tools, resources and skills using Linux FUSE or virtio-fs for a Linux guest.
+- **Architecture fit**. Q-165 / H/I/J. Compare MCPFS with direct MCP and an Abrams-owned search adapter. Evaluate whether on-demand discovery reduces context and improves tool selection for authorized research and developer workers. Keep model selection, credentials and action grants with Abrams Core.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 root. Linux FUSE and Linux guest variants require distinct host qualification. Windows and WSL2 compatibility are unverified.
+- **Next gate**. Start with a synthetic local MCP service. Compare task success, discovery tokens, startup and invocation latency, cache freshness, errors and cleanup. Verify a policy-filtered tool surface, denied effects, per-worker identity, data scope, deadlines, cancellation and ambiguous-outcome handling. Qualify virtio-fs and remote transports independently.
+- **Evidence**. Pinned README, license, Rust manifest, FUSE and virtio-fs adapters, and representative session, cache and tool source.
+- **Record IDs:** infra.mcpfs
+- **Recorded revision:** 48b359f59fb58b7d679594d42dadaa205fd2e62c
+- **Review date:** 2026-12-05
+
+- Linux FUSE and vhost-user virtio-fs share a virtual filesystem that projects MCP catalogs. FUSE requires the device and mount helper. Virtio-fs requires a separate Linux guest and host backend. Keep a direct MCP control.
+- Mounted tool execution can make remote changes even though the filesystem is read-only. Qualify the scope of credentials and tool grants independently from mount permissions. Treat discovered instructions as untrusted.
+- Resources and skills can be cached with per-server limits, expiry and invalidation. Open handles can retain earlier snapshots. Names and schemas are collected at mount time. Test freshness and teardown with stale, revoked and conflicting fixture data.
+- Virtio-fs can run out of result buffer after a tool has run. A transport or output error leaves the action outcome uncertain. Test effect receipts, duplicate prevention and cancellation with a synthetic state change.
+- Apache 2.0 applies to the repository. Server tools, skills, content and hosted MCP terms are separate. Linux support does not establish Windows compatibility or any savings on this host.
+
+[Source 1](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/README.md) · [Source 2](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/LICENSE) · [Source 3](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/Cargo.toml) · [Source 4](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/fusefs/src/fs.rs) · [Source 5](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/virtiofs/src/fs.rs) · [Source 6](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/session.rs) · [Source 7](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/cache.rs) · [Source 8](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/tool.rs)
+
 
 - **November 9 source assessment:** `source-reviewed-bounded` at `48f734ade1dfdb0690c887883c3a7574625a6804`.
   - This remains a collected prompt directory, not an authenticated vendor prompt specification. Root CC0 waiver applies only to rights the affirmer can waive and does not establish ownership or authenticity of third-party material.
