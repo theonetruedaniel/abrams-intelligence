@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 7, 2026. This is a deduplicated map of **220 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **323 entries** (150 frozen catalog records plus 173 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 7, 2026. This is a deduplicated map of **221 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **324 entries** (150 frozen catalog records plus 174 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 192 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 193 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -3047,6 +3047,28 @@ Sources: [source 1](https://github.com/NVIDIA/SkillSpector/blob/3c2c5d7a1ee148d2
 
 
 ## Skills and development
+
+<a id="coco-research-coco"></a>
+### CoCo
+
+[coco-research/coco](https://github.com/coco-research/coco) · **Shortlisted / planned**
+
+- **Purpose**. Open-core collection of advisory personas, skills, commands and agent adapters for development and project work.
+- **Architecture fit**. Q-170 / H/J. Compare a small selection of advisory prompts with the same model and a neutral review prompt on architecture and general assistant planning. Measure unique verified findings, false positives, duplication and token cost. Keep Core in charge of permissions and model routes.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 core, proprietary Super Intelligence subtree and separate vendored terms. The Bash Codex adapter generates a project AGENTS.md. Native Windows compatibility is unverified.
+- **Next gate**. Review exact selected prompt files and their rights. Start with supplied text, synthetic inputs and a fixed model. Compare quality and cost with the baseline. Check instruction precedence, retention and egress before evaluating host adapters. Qualify installer writes, rollback and update behavior separately.
+- **Evidence**. Pinned README, notices, license, plugin manifest and Codex adapter documentation and manifest.
+- **Record IDs:** dev.coco
+- **Recorded revision:** 0ab82c3bc9241f71e718707fbe948246d5fec9f3
+- **Review date:** 2026-12-07
+
+- Personas can give a review structure. Their names do not confer independent human expertise or validate findings. Blind-grade each output against the same task and model.
+- The Codex adapter documents compiling commands, agents and rules into AGENTS.md. Compare context size, precedence and rollback before any project configuration change.
+- The NOTICE distinguishes Apache 2.0 core, proprietary components and specific third-party assets. Evaluate approved components individually and verify separate rights.
+- Upstream describes a local workflow with an optional GitHub version check. The host agent still owns provider calls. Verify network destinations and local writes before any execution.
+
+[Source 1](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/README.md) · [Source 2](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/NOTICE) · [Source 3](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/LICENSE) · [Source 4](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/.claude-plugin.json) · [Source 5](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/adapters/codex/README.md) · [Source 6](https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/adapters/codex/manifest.json)
+
 
 <a id="backnotprop-plannotator"></a>
 ### Plannotator
