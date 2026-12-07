@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 5, 2026. This is a deduplicated map of **216 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **319 entries** (150 frozen catalog records plus 169 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 7, 2026. This is a deduplicated map of **217 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **320 entries** (150 frozen catalog records plus 170 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 189 shortlisted/planned, 25 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 189 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -2211,6 +2211,27 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 
 ## Models and inference
+
+<a id="oathbreaker-ai-oathburn"></a>
+### Oathburn
+
+[Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) · **Collected reference**
+
+- **Purpose**. Model modification tool and maintained fork of Heretic. Its documented default removes refusals from language models.
+- **Architecture fit**. Q-166 / H/J. Collected reference for recording model provenance and behavioral trade-offs. For Abrams evaluation, measure false refusals, verbosity and calibration using unchanged baseline models and benign assistant tasks. This project is a model modification utility.
+- **Current status**. Collected reference. Execution deferred. Pinned package metadata declares AGPL-3.0-or-later and version 2.2.0rc2. Model artifact rights are separate.
+- **Next gate**. Use unchanged, provenance-verified baselines in the existing task-quality evaluation. Score false refusals and preference adherence alongside accuracy and policy compliance. Record setup and evaluation costs separately.
+- **Evidence**. Pinned README, fork NOTICE, license and package metadata.
+- **Record IDs:** research.oathburn
+- **Recorded revision:** b245505a302ba636b92cda2959f88cdd60a3cc4d
+- **Review date:** 2026-12-07
+
+- The NOTICE identifies Heretic as the upstream and records the fork point. Package metadata at the inspected revision is a release candidate. Treat the source pin and any distributed artifact as separate identities.
+- The default workflow modifies model behavior. Performance claims for modified weights do not establish behavior on Abrams tasks or suitability for an agent runtime.
+- The package requires Python 3.10 or newer. Actual Windows, accelerator, memory, storage and power requirements were not measured. This entry records the source as a reference only.
+
+[Source 1](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/README.md) · [Source 2](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/NOTICE) · [Source 3](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/LICENSE) · [Source 4](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/pyproject.toml)
+
 
 <a id="openvinotoolkit-openvino"></a>
 ### OpenVINO
