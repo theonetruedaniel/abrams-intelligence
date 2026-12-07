@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 7, 2026. This is a deduplicated map of **218 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **321 entries** (150 frozen catalog records plus 171 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 7, 2026. This is a deduplicated map of **220 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **323 entries** (150 frozen catalog records plus 173 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 190 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 192 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -3047,6 +3047,46 @@ Sources: [source 1](https://github.com/NVIDIA/SkillSpector/blob/3c2c5d7a1ee148d2
 
 
 ## Skills and development
+
+<a id="backnotprop-plannotator"></a>
+### Plannotator
+
+[backnotprop/plannotator](https://github.com/backnotprop/plannotator) · **Shortlisted / planned**
+
+- **Purpose**. Browser-based review of plans and code with inline annotations, revision feedback and approval.
+- **Architecture fit**. Q-168 / H/J. Compare with Markdown diffs and the existing manual review workflow. Measure time to decision, stale-plan rejection and whether each comment maps to the intended revision. Product fit is inspiration for review of an assistant plan before an action.
+- **Current status**. Source reviewed, planned and untested. MIT or Apache 2.0. Codex integration reads a rollout transcript via an experimental Stop hook. The Windows installer documents manual hook setup. Native Windows hook support is unverified.
+- **Next gate**. Begin with a synthetic plan and standalone review. Test annotation round trips, plan identity, expiry, feedback retries, browser binding and cleanup. Qualify Codex hooks separately. Confirm any share, sync or export destination before use.
+- **Evidence**. Pinned documentation, licensing and representative integration source or skill instructions.
+- **Record IDs:** dev.plannotator
+- **Recorded revision:** a68db26a45bbb6015a2003ea200141553beb099d
+- **Review date:** 2026-12-07
+
+- The Codex integration opens review after a plan is rendered and can return feedback to request another revision. Review approval is a UI decision. Abrams Core still owns permission to act.
+- The hook can access transcript content. Local review, sharing and per-agent configuration have different data paths. Use synthetic plans and inspect revision, retention and cleanup behavior.
+
+[Source 1](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/README.md) · [Source 2](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/LICENSE-MIT) · [Source 3](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/LICENSE-APACHE) · [Source 4](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/package.json) · [Source 5](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/apps/codex/README.md) · [Source 6](https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/packages/ui/utils/sharing.ts)
+
+
+<a id="google-labs-code-stitch-skills"></a>
+### Stitch Skills
+
+[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) · **Shortlisted / planned**
+
+- **Purpose**. Agent skills for using Google Stitch MCP to generate screens, capture design rules and build React components.
+- **Architecture fit**. Q-169 / H/J. Compare a synthetic Abrams screen from an identical brief against the existing design-to-code workflow. Score design fidelity, reuse, accessibility, responsiveness and rework. Evaluate the skill pack and the hosted service separately.
+- **Current status**. Source reviewed, planned and untested. Apache 2.0 skill repository. The hosted Stitch MCP endpoint requires separate authentication and service terms. V1 and V2 tool paths differ.
+- **Next gate**. Start with a fictional design brief and public assets. Pin the skill and endpoint version. Verify data recipients, project write scope, export and deletion, generated code rights, accessibility, quotas and total cost before relying on the workflow.
+- **Evidence**. Pinned documentation, licensing and representative integration source or skill instructions.
+- **Record IDs:** dev.stitch-skills
+- **Recorded revision:** 7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a
+- **Review date:** 2026-12-07
+
+- The pinned skills describe remote screen generation and importing project artifacts into a React workflow. DESIGN.md carries design guidance, while generated code needs normal engineering review.
+- A cloud call can send prompts and design context or alter a Stitch project. Verify the exact host and MCP version, permissions, data retention and artifact export with an approved fixture.
+
+[Source 1](https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/README.md) · [Source 2](https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/LICENSE) · [Source 3](https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-design/skills/generate-design/SKILL.md) · [Source 4](https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-utilities/skills/design-md/SKILL.md) · [Source 5](https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-build/skills/react-components/SKILL.md)
+
 
 <a id="pierridotite-mobile-agent-testers"></a>
 ### Mobile Agent Testers
