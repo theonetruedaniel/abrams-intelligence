@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 7, 2026. This is a deduplicated map of **217 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **320 entries** (150 frozen catalog records plus 170 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 7, 2026. This is a deduplicated map of **218 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **321 entries** (150 frozen catalog records plus 171 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 189 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 190 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -1800,6 +1800,29 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 
 ## Memory and research
+
+<a id="mvanhorn-last30days-skill"></a>
+### Last30Days
+
+[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · **Shortlisted / planned**
+
+- **Purpose**. Time-bounded research skill and CLI that gathers and ranks recent public discussion across multiple sources.
+- **Architecture fit**. Q-167 / H/I/J. Compare against HyperResearch and direct public-source search for recent announcements, community feedback and project research. Measure incremental source coverage and verified evidence. Treat popularity as a discovery signal. Abrams Core owns provider selection, credentials, retention and budgets.
+- **Current status**. Source reviewed, planned and untested. MIT root and Python 3.12+ in source metadata. Exact Windows integration, external source access and costs remain unverified.
+- **Next gate**. Compare local scoring on public synthetic topics using approved sources. Record date-window accuracy, unique validated links, source diversity, primary-source corroboration, ranking precision, latency and total cost. Confirm approved recipients, disabled browser session access, bounded fan-out, cancellation and report or database cleanup before broader testing.
+- **Evidence**. Pinned README, skill, configuration, license, package metadata and rerank/storage source.
+- **Record IDs:** research.last30days
+- **Recorded revision:** 7b4eb89f74979945734c6c8601ef25f78e5ce476
+- **Review date:** 2026-12-07
+
+- Source coverage depends on enabled adapters, installed dependencies, credentials and service limits. A 30-day request does not guarantee that each source covers the full window. Score dated evidence per source and report gaps.
+- The optional provider reranking path sends the topic and candidate snippets to a configured reasoning provider. Documented automatic selection can use inherited credentials. Compare local scoring first and explicitly approve any remote recipient and cost.
+- Configuration describes browser session access and optional transcript harvesting as distinct paths. Keep those outside the first comparison. Review the exact Windows host paths, dependency behavior and report/cache settings before qualification.
+- Optional SQLite persistence and report files have separate lifecycles. Verify storage suppression, retention and disposal with synthetic data. Search egress and reranking egress are different boundaries.
+- Popularity and engagement can inform what to investigate. Validate dates, citations, original claims and duplicate stories independently before relying on a synthesis.
+
+[Source 1](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md) · [Source 2](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/LICENSE) · [Source 3](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/CONFIGURATION.md) · [Source 4](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/pyproject.toml) · [Source 5](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/SKILL.md) · [Source 6](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/scripts/lib/rerank.py) · [Source 7](https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/scripts/store.py)
+
 
 - **November 9 source assessment:** `reviewed` at `f6fd79ccffe2b631db99556e862b008cba04f5ab`.
   - Current source describes a desktop-runtime/browser intermediary for both legacy Codex Desktop and newer ChatGPT Desktop; it remains adjacency/remote UI scope, not independently qualified coding runtime.
