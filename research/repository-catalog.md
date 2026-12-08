@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 7, 2026. This is a deduplicated map of **221 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **324 entries** (150 frozen catalog records plus 174 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 8, 2026. This is a deduplicated map of **223 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **326 entries** (150 frozen catalog records plus 176 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -28,7 +28,7 @@ Start with the capability you need. These projects span different roles; they ar
 - **Selected advisory content:** one pinned design skill is selected; its repository is not adopted as a runtime.
 - **Adopted integration:** an exact accepted product integration. None is claimed in this catalog.
 
-Counts: 193 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
+Counts: 195 shortlisted/planned, 26 collected references, 1 tested development selector, 1 selected advisory-content source; **zero adopted product integrations**.
 
 Coverage is the union of GitHub identities explicitly linked in the September 4 frozen catalog, dated intake overlays through November 8, and the collected research references. Six September 22 Jev references remain research-only without registration records; Foreman is now registered under Q-56. Documentation-only technologies, model/API routes and local controls remain in the full register. Transitive dependency trees and every project in an upstream directory are not asserted to be evaluated candidates.
 
@@ -2235,6 +2235,26 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 ## Models and inference
 
+<a id="niko1221-strata"></a>
+### Strata
+
+[Niko1221/Strata](https://github.com/Niko1221/Strata) · **Shortlisted / planned**
+
+- **Purpose**. Local model desktop app and inference service with hardware-sized model packs and compatible API interfaces.
+- **Architecture fit**. Q-172 / H/J. Compare on the Abrams Windows host against Ollama, llama.cpp and Magnitude. Match model and quantization where possible. Score local chat and document tasks as well as runtime metrics.
+- **Current status**. Source reviewed, planned and untested. MIT repository. Backend, driver, release binary and model pack rights and compatibility require separate checks. Upstream release grid distinguishes Windows manual checks.
+- **Next gate**. Pin model, pack, engine and driver. Measure first-token latency, throughput, answer quality, RAM, VRAM and disk. Verify endpoint binding, updates, cancellation and cleanup.
+- **Evidence**. Pinned repository documentation, license and representative source or skill metadata.
+- **Record IDs:** inference.strata
+- **Recorded revision:** 3f72fa282604d2405e00a73c928c5076bc0c0df0
+- **Review date:** 2026-12-08
+
+- The upstream grid separates release, machine, model and drafter settings. Treat each pairing independently.
+- The Windows path in the documented grid differs from the automated POSIX runner. Upstream results do not qualify the Abrams host.
+
+[Source 1](https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/README.md) · [Source 2](https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/LICENSE) · [Source 3](https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/docs/RELEASE_GRID.md)
+
+
 <a id="oathbreaker-ai-oathburn"></a>
 ### Oathburn
 
@@ -3048,6 +3068,26 @@ Sources: [source 1](https://github.com/NVIDIA/SkillSpector/blob/3c2c5d7a1ee148d2
 
 ## Skills and development
 
+<a id="rindig-icm-architect"></a>
+### ICM Architect
+
+[RinDig/icm-architect](https://github.com/RinDig/icm-architect) · **Shortlisted / planned**
+
+- **Purpose**. Skill for organizing workflows and knowledge into folder-based agent workspaces with entry instructions and context maps.
+- **Architecture fit**. Q-171 / H/J. Compare a small synthetic research workspace with the existing Abrams Markdown and Obsidian structure. Measure cold-start task accuracy, context read and maintenance effort.
+- **Current status**. Source reviewed, planned and untested. MIT source. The skill describes migration and validation, including case-folded path checks. Host behavior remains untested.
+- **Next gate**. Start with a disposable copy. Verify links, file hashes, case collisions, instruction precedence and rollback. Keep a no-migration baseline.
+- **Evidence**. Pinned repository documentation, license and representative source or skill metadata.
+- **Record IDs:** dev.icm-architect
+- **Recorded revision:** 8bc2f5610d3843b3ffa31a142effe6b6337fef3c
+- **Review date:** 2026-12-08
+
+- The skill describes sequence, shelf and catalog patterns plus a cold-start walk test.
+- Existing workspace migration includes copy, verification and removal. Validate those steps on fixture files without moving the live vault or repository.
+
+[Source 1](https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/README.md) · [Source 2](https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/LICENSE) · [Source 3](https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/SKILL.md)
+
+
 <a id="coco-research-coco"></a>
 ### CoCo
 
@@ -3634,6 +3674,14 @@ Sources: [source 1](https://github.com/google/elephant-goldfish-model/blob/bdcfe
   - Representative hook authority retirement resolves aliases, records fences, revokes hydrated authority and clears transcript/status/cache state; this is relevant stale-session design material, not proof processes stopped.
   - README discloses anonymous telemetry and opt-out; signed Windows distribution claim remains separate from this source screen.
 - **Assessment sources:** [source1](https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L20); [source2](https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L262); [source3](https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L300); [source4](https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/src/main/agent-hooks/server/server-authority-fences.ts#L10). Representative source screening; no execution or admission.
+
+
+- **December 8 source refresh**. Q-34 / H/I. Compare local development supervision against terminals and the Abrams dashboard. Use synthetic events for any later connector comparison. Core owns approvals, credentials and effects. Check local supervision first. Verify descendant Stop, worktree recovery, Windows resource use and telemetry. Separately test connector identity, duplicate events, one-shot grants, outbound recipients and budget. Source reviewed and untested at `99b483726ba90f0c9d1d662cee64f23f5c27ba46`.
+
+- Worktree separation and authority retirement do not establish containment or process termination.
+- The bot CLI and README motivate a fixture-based connector comparison with no real messages, tickets or pull requests.
+
+[Source 1](https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/README.md) · [Source 2](https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/LICENSE) · [Source 3](https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/package.json) · [Source 4](https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/src/main/agent-hooks/server/server-authority-fences.ts) · [Source 5](https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/src/cli/automations/automation-bot-create.ts)
 
 <a id="markfulton-ai-employees"></a>
 ### AI Employees
