@@ -2283,6 +2283,7 @@ Sources: [source 1](https://github.com/PurpleDoubleD/locally-uncensored/blob/3df
 
 [Source 1](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/README.md) · [Source 2](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/NOTICE) · [Source 3](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/LICENSE) · [Source 4](https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/pyproject.toml)
 
+- **December 9 upstream provenance**. [Heretic at `cd315cbc`](https://github.com/p-e-w/heretic/tree/cd315cbceb0232755a1e4402ac42a5ffb10398e1) was archived on November 28, 2026. [AGPL-3.0 source license](https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/LICENSE). The Q-166 behavior comparison uses unchanged models.
 
 <a id="openvinotoolkit-openvino"></a>
 ### OpenVINO
