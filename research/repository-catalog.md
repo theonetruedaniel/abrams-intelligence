@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 8, 2026. This is a deduplicated map of **223 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **326 entries** (150 frozen catalog records plus 176 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 11, 2026. This is a deduplicated map of **224 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **327 entries** (150 frozen catalog records plus 177 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -3076,6 +3076,26 @@ Sources: [source 1](https://github.com/NVIDIA/SkillSpector/blob/3c2c5d7a1ee148d2
 
 
 ## Skills and development
+
+<a id="1jehuang-jcode"></a>
+### jcode
+
+[1jehuang/jcode](https://github.com/1jehuang/jcode) · **Shortlisted / planned**
+
+- **Purpose:** Native Windows coding-agent harness with model selection and agent teams.
+- **Architecture fit:** Q-57 / H/I/J. Compare jcode on native Windows with OpenRig on WSL2 and a serial builder/reviewer on the same Abrams coding-workspace task.
+- **Current status:** Source reviewed, planned and untested. MIT source. Windows binary trust, provider eligibility and worker isolation need qualification.
+- **Next gate:** Check the exact Windows release, clean-profile credential isolation, permitted model selection, telemetry, independent patch acceptance, total cost, workspace recovery and Stop for every worker.
+- **Evidence:** Pinned Windows, team, provider, telemetry and license documentation.
+- **Registered records:** `dev.jcode`
+- **Recorded revision:** `38cbe4411b9ba2bb0fa21053fb4412d208abc725`
+- **Review date:** 2026-12-11
+
+- The Windows guide documents native named pipes and process management. Authenticode signing requires release configuration.
+- Teams can be composed manually or spawned by the coding agent. Scope and cancellation need independent checks.
+- Provider documentation describes local endpoints and credential discovery from other clients. Full transcript sharing is separate from ordinary telemetry.
+
+[LICENSE](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/LICENSE) · [docs/WINDOWS.md](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/docs/WINDOWS.md#L1-L16) · [README.md](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/README.md#L122-L135) · [OAUTH.md](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/OAUTH.md#L7-L24) · [OAUTH.md](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/OAUTH.md#L347-L365) · [TELEMETRY.md](https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/TELEMETRY.md#L1-L18)
 
 <a id="rindig-icm-architect"></a>
 ### ICM Architect
