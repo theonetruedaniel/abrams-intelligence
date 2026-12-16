@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 11, 2026. This is a deduplicated map of **224 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **327 entries** (150 frozen catalog records plus 177 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 16, 2026. This is a deduplicated map of **225 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **328 entries** (150 frozen catalog records plus 178 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -1368,6 +1368,27 @@ Sources: [source 1](https://github.com/JosssphZhou/poki/blob/0b986264db2ba036599
 
 
 ## Interface and media
+
+<a id="walidboulanouar-freefall"></a>
+### Freefall
+
+[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · **Shortlisted / planned**
+
+- **Purpose:** Voice and screen assistant with local and cloud model options, dry-run previews and desktop actions.
+- **Architecture fit:** Q-173 / I/J. Compare Freefall voice and screen workflow with the planned Jarvis path using finalized speech input and scoped desktop tools.
+- **Current status:** Source reviewed, planned and untested. MIT source. Apple silicon is the primary platform. Windows is an unsigned preview and needs independent qualification.
+- **Next gate:** Measure time to a useful preview and effects after revised or canceled speech. Verify final-intent gating, app-scoped capture, actual audio and screen recipients, approvals, takeover and Stop.
+- **Evidence:** Pinned workflow, Windows preview, capture and routing documentation, gate source and MIT license.
+- **Registered records:** `agent.freefall`
+- **Recorded revision:** `9f629e494186bab87a19731037c3d03981a15d91`
+- **Review date:** 2026-12-16
+
+- The documented design separates streamed planner proposals, quick decisions, and desktop execution. Test how transcript corrections invalidate pending work.
+- The Windows source guide defaults to dry run and describes per-app capture bound to a process instance. Qualify the exact preview artifact and test scope drift.
+- The Rust gate source covers deterministic rules and parity with its Python reference. Test the complete approval and Stop paths separately.
+- Cloud routes can receive voice, frames and application text. Check each configured speech, planner and decision recipient independently.
+
+[LICENSE](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/LICENSE) · [README.md](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L21-L28) · [README.md](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L84-L127) · [README.md](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L442-L468) · [clients/windows/README.md](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/clients/windows/README.md#L1-L21) · [clients/brain/gate/src/lib.rs](https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/clients/brain/gate/src/lib.rs#L1-L9)
 
 <a id="vercel-labs-ui"></a>
 ### UI SDK (Vercel Labs)
