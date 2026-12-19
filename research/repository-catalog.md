@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 16, 2026. This is a deduplicated map of **225 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **328 entries** (150 frozen catalog records plus 178 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 18, 2026. This is a deduplicated map of **226 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **329 entries** (150 frozen catalog records plus 179 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -1368,6 +1368,27 @@ Sources: [source 1](https://github.com/JosssphZhou/poki/blob/0b986264db2ba036599
 
 
 ## Interface and media
+
+<a id="lymvista-deskdive"></a>
+### DeskDive
+
+[lymvista/DeskDive](https://github.com/lymvista/DeskDive) · **Shortlisted / planned**
+
+- **Purpose:** Rust desktop-control agent exposing screen observation, pointer and keyboard actions and session controls through MCP.
+- **Architecture fit:** Q-18 / G/H. Compare DeskDive with Cua Driver/Bench and admitted desktop adapters on the same synthetic Windows tasks. Reuse Q-173 Jarvis fixtures where relevant.
+- **Current status:** Source reviewed, planned and untested. Cargo declares MIT OR Apache-2.0. Windows release trust and mixed-DPI multi-monitor behavior need qualification.
+- **Next gate:** Measure observation-to-action latency, task completion and resources. Verify stale observation rejection, target scope, local confirmation, physical takeover, Stop and input release, provider egress and cost on the exact Windows build.
+- **Evidence:** Pinned README, Cargo package metadata, license files and representative MCP handler and test.
+- **Registered records:** `tool.deskdive`
+- **Recorded revision:** `7b64b1cfecfab1099b7c26b4c460e9f05c746307`
+- **Review date:** 2026-12-18
+
+- The README documents a Rust desktop client and stdio MCP interface. The published capture and Stop timings are platform-specific claims.
+- The MCP handler calls host.stop for session_stop. session_resume checks current state and rejects blocked state without issuing a resume command.
+- A source test rejects a remote confirm field. Verify the actual end-to-end approval path, including races with physical input.
+- The Windows archive is documented as unsigned. Mixed-DPI multi-monitor behavior has an explicit scope limitation.
+
+[LICENSE-MIT](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/LICENSE-MIT) · [LICENSE-APACHE](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/LICENSE-APACHE) · [Cargo.toml](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/Cargo.toml#L1-L9) · [README.md](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/README.md#L91-L110) · [README.md](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/README.md#L140-L147) · [src/mcp.rs](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L436-L451) · [src/mcp.rs](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L496-L512) · [src/mcp.rs](https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L868-L876)
 
 <a id="walidboulanouar-freefall"></a>
 ### Freefall
