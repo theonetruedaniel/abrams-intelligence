@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 18, 2026. This is a deduplicated map of **226 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **329 entries** (150 frozen catalog records plus 179 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 22, 2026. This is a deduplicated map of **227 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **330 entries** (150 frozen catalog records plus 180 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -49,6 +49,27 @@ Free Claude Code, LiteRT-LM, Open Generative AI, DeepSeek Harness, MCPToon, Hono
 | Tools and browsing | Capability-scoped adapters; no inherited tool or account authority. |
 
 ## Agent runtimes
+
+<a id="codewithnitish01-openultron"></a>
+### OpenUltron
+
+[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) · **Shortlisted / planned**
+
+- **Purpose:** OpenJarvis-derived voice assistant with Windows UI Automation, Android Pilot and cloud/local model selection.
+- **Architecture fit:** Q-150 / E/H/I/J. Compare OpenUltron with upstream OpenJarvis for incremental Windows voice and Android assistant value. Reuse Q-173 voice and Q-18 desktop fixtures. Evaluate companion linkage and native device control independently.
+- **Current status:** Source reviewed, planned and untested. Apache-2.0 derivative source. Android release is a test build. Local speech and model options coexist with cloud Pilot routes.
+- **Next gate:** Qualify exact Windows and Android builds separately. Compare task completion, voice latency, effective cloud/local and fallback routes, data recipients, approval scope, device identity, revocation, Stop and total costs.
+- **Evidence:** Pinned README, Apache license, desktop Pilot source and Android Pilot rules.
+- **Registered records:** `agent.openultron`
+- **Recorded revision:** `56ff703b5d535917b244045566f8f727edfe9e25`
+- **Review date:** 2026-12-22
+
+- The README credits OpenJarvis for the engine, memory and tools. OpenUltron adds voice, Pilot, Android and model routing UI. Its Android Pilot credits OpenPhoneUse and its desktop command design credits Freefall.
+- The privacy section documents a cloud Pilot driver by default and a separate vision-provider fallback. Verify all recipients on synthetic data even when local speech and chat are selected.
+- The desktop Pilot loop checks Stop and refreshes the screen after changes. Actual input release and independent approval enforcement need runtime evidence.
+- Android PilotRules contains routing retries and a screen-evidence check for numeric results. Verify consent, effects and cancellation on separately qualified Android fixtures.
+
+[LICENSE](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/LICENSE) · [README.md](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L114-L140) · [README.md](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L175-L194) · [README.md](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L506-L534) · [src/ultron/server/pilot_mode.py](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/src/ultron/server/pilot_mode.py#L392-L542) · [android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/PilotRules.kt](https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/PilotRules.kt#L3-L23)
 
 <a id="agentverse-os-agentverse-os"></a>
 ### AgentVerse OS
