@@ -6,7 +6,7 @@ November 9, 2026 currentness audit: all 299 registered IDs reconciled and all 19
 
 Model/route observations on November 9: Qwen3.8 has a newer upstream revision; Laya current metadata differs from the historical experiment scope, whose checkpoint and results are preserved. Mercury 3 remains documented, without an API availability test. The official Kimi model list marks hosted kimi-k2.5 deprecated; K3 stays a separate intake-required candidate. Moonshot documentation redirects to platform.kimi.ai. The XDA context-placement source could not be accessed; its supporting Anthropic sources resolve. No new token-saving measurement is claimed.
 
-Updated December 22, 2026. This is a deduplicated map of **227 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **330 entries** (150 frozen catalog records plus 180 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
+Updated December 23, 2026. This is a deduplicated map of **228 GitHub repositories** actually recorded in Abrams discovery and research, plus five related model repositories and one hosted model route. The underlying register contains **331 entries** (150 frozen catalog records plus 181 later proposals). Routes, configurations, controls and platform prerequisites are not all separate repositories.
 
 [Interactive explorer](https://theonetruedaniel.github.io/architecture/#repository-catalog) · [Machine-readable catalog](repository-catalog.json) · [Full register](candidate-research.md) · [Progress in plan order](../docs/progress.md)
 
@@ -4003,6 +4003,27 @@ Sources: [source 1](https://github.com/google/elephant-goldfish-model/blob/bdcfe
 - **Historical intake revision:** `2d9b8f26c8b711481c19b63f1f62779432ef3768`.
 
 ## Tools and browsing
+
+<a id="nvidia-noca"></a>
+### NOCA
+
+[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · **Shortlisted / planned**
+
+- **Purpose:** Computer-use research toolkit with independent desktop, browser and terminal controllers and an isolated-agent experiment harness.
+- **Architecture fit:** Q-18 / G/H: compare individual controllers with existing computer-use routes. Q-100 / I/J: compare NOCA isolated target and agent lifecycle with existing bake-off worker infrastructure.
+- **Current status:** Source reviewed, planned and untested. Apache-2.0 repository. Host sandbox, Windows target controllers, signed artifacts and provider eligibility require separate qualification.
+- **Next gate:** Compare matched synthetic task success, observation-to-action latency and full costs. Verify target identity, controller scopes, approvals, credential and data egress, resource budgets, independent receipts and Stop across agent, sandbox and target.
+- **Evidence:** Pinned README, Apache license, controller documentation, CLI routing and lifecycle guide and audit guide.
+- **Registered records:** `tool.noca`
+- **Recorded revision:** `0807956d52a0da2664259973ceb5d1e9122dd00f`
+- **Review date:** 2026-12-23
+
+- The README describes an OpenShell agent sandbox and a separate VM or SSH target, with the CLI router keeping provider credentials outside the sandbox. Qualify both boundaries.
+- The controller guide documents independent authenticated HTTPS computer, browser and terminal services with native Windows executables. Compare individual services without requiring an agent sandbox or live provider.
+- The CLI guide requires OpenShell v0.1.4 and Docker for managed sandboxes and documents task Stop as cooperative. Verify process and target-controller teardown as an independent outcome.
+- The audit guide says counters persist across restarts and approvals. It also distinguishes audit records from task success. Use independent artifact and effect checks.
+
+[LICENSE](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/LICENSE) · [README.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/README.md#L30-L46) · [README.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/README.md#L68-L99) · [controllers/README.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/controllers/README.md#L1-L14) · [docs/cli/README.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/docs/cli/README.md#L153-L161) · [docs/cli/README.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/docs/cli/README.md#L378-L399) · [agent/docs/guides/budgets-and-audit.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/agent/docs/guides/budgets-and-audit.md#L49-L60) · [agent/docs/guides/budgets-and-audit.md](https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/agent/docs/guides/budgets-and-audit.md#L127-L167)
 
 <a id="openai-mcpfs"></a>
 ### MCPFS
